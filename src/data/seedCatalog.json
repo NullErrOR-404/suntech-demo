@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "allen-key-metric",
+    "slug": "allen-key-metric",
+    "name": "Allen Key (Metric)",
+    "categoryId": "allen-keys-sets",
+    "summary": "36 metric hex key sizes from 1.5 to 50 with short and long arm lengths.",
+    "description": "Individual metric L-shaped hex keys supplied across 36 sizes (1.5 through 50) with dual arm length dimensions from the supplied specification sheet.",
+    "imageUrl": "/assets/products/allen-key.jpg",
+    "imageMatchNote": "Probable family photo (Allen Key.jpg.jpeg)",
+    "sourceWorkbook": "Allen Key Metric.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length1",
+        "label": "Length 1",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "length2",
+        "label": "Length 2",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "akm-1",
+        "code": "351-1.5",
+        "size": "1.5",
+        "specs": {
+          "length1": "16",
+          "length2": "50"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-2",
+        "code": "351-2",
+        "size": "2",
+        "specs": {
+          "length1": "18",
+          "length2": "55"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-3",
+        "code": "351-2.5",
+        "size": "2.5",
+        "specs": {
+          "length1": "20",
+          "length2": "59"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-4",
+        "code": "351-3",
+        "size": "3",
+        "specs": {
+          "length1": "23",
+          "length2": "65"
+        },
+        "flagNote": "Duplicate code '351-3' shared across multiple sizes in source sheet — confirm code"
+      },
+      {
+        "id": "akm-5",
+        "code": "351-3",
+        "size": "4",
+        "specs": {
+          "length1": "24",
+          "length2": "71"
+        },
+        "flagNote": "Duplicate code '351-3' shared across multiple sizes in source sheet — confirm code"
+      },
+      {
+        "id": "akm-6",
+        "code": "351-5",
+        "size": "5",
+        "specs": {
+          "length1": "30",
+          "length2": "81"
+        },
+        "flagNote": "Duplicate code '351-5' shared across multiple sizes in source sheet — confirm code"
+      },
+      {
+        "id": "akm-7",
+        "code": "351-5",
+        "size": "6",
+        "specs": {
+          "length1": "34",
+          "length2": "90"
+        },
+        "flagNote": "Duplicate code '351-5' shared across multiple sizes in source sheet — confirm code"
+      },
+      {
+        "id": "akm-8",
+        "code": "351-5",
+        "size": "7",
+        "specs": {
+          "length1": "37",
+          "length2": "96"
+        },
+        "flagNote": "Duplicate code '351-5' shared across multiple sizes in source sheet — confirm code"
+      },
+      {
+        "id": "akm-9",
+        "code": "351-8",
+        "size": "8",
+        "specs": {
+          "length1": "40",
+          "length2": "102"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-10",
+        "code": "351-10",
+        "size": "10",
+        "specs": {
+          "length1": "45",
+          "length2": "120"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-11",
+        "code": "351-12",
+        "size": "12",
+        "specs": {
+          "length1": "55",
+          "length2": "138"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-12",
+        "code": "351-14",
+        "size": "14",
+        "specs": {
+          "length1": "65",
+          "length2": "151"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-13",
+        "code": "351-16",
+        "size": "16",
+        "specs": {
+          "length1": "75",
+          "length2": "157"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-14",
+        "code": "351-17",
+        "size": "17",
+        "specs": {
+          "length1": "75",
+          "length2": "157"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-15",
+        "code": "351-18",
+        "size": "18",
+        "specs": {
+          "length1": "75",
+          "length2": "162"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-16",
+        "code": "351-19",
+        "size": "19",
+        "specs": {
+          "length1": "83",
+          "length2": "176"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-17",
+        "code": "351-20",
+        "size": "20",
+        "specs": {
+          "length1": "83",
+          "length2": "176"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-18",
+        "code": "351-21",
+        "size": "21",
+        "specs": {
+          "length1": "83",
+          "length2": "185"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-19",
+        "code": "351-22",
+        "size": "22",
+        "specs": {
+          "length1": "90",
+          "length2": "205"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-20",
+        "code": "351-23",
+        "size": "23",
+        "specs": {
+          "length1": "90",
+          "length2": "205"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-21",
+        "code": "351-24",
+        "size": "24",
+        "specs": {
+          "length1": "95",
+          "length2": "218"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-22",
+        "code": "351-25",
+        "size": "25",
+        "specs": {
+          "length1": "105",
+          "length2": "220"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-23",
+        "code": "351-26",
+        "size": "26",
+        "specs": {
+          "length1": "105",
+          "length2": "220"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-24",
+        "code": "351-27",
+        "size": "27",
+        "specs": {
+          "length1": "105",
+          "length2": "227"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-25",
+        "code": "351-28",
+        "size": "28",
+        "specs": {
+          "length1": "105",
+          "length2": "227"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-26",
+        "code": "351-30",
+        "size": "30",
+        "specs": {
+          "length1": "120",
+          "length2": "227"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-27",
+        "code": "351-32",
+        "size": "32",
+        "specs": {
+          "length1": "120",
+          "length2": "240"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-28",
+        "code": "351-34",
+        "size": "34",
+        "specs": {
+          "length1": "125",
+          "length2": "250"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-29",
+        "code": "351-36",
+        "size": "36",
+        "specs": {
+          "length1": "140",
+          "length2": "240"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-30",
+        "code": "351-38",
+        "size": "38",
+        "specs": {
+          "length1": "140",
+          "length2": "250"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-31",
+        "code": "351-40",
+        "size": "40",
+        "specs": {
+          "length1": "155",
+          "length2": "280"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-32",
+        "code": "351-41",
+        "size": "41",
+        "specs": {
+          "length1": "155",
+          "length2": "280"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-33",
+        "code": "351-42",
+        "size": "42",
+        "specs": {
+          "length1": "165",
+          "length2": "300"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-34",
+        "code": "351-46",
+        "size": "46",
+        "specs": {
+          "length1": "180",
+          "length2": "335"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-35",
+        "code": "351-48",
+        "size": "48",
+        "specs": {
+          "length1": "180",
+          "length2": "350"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "akm-36",
+        "code": "351-50",
+        "size": "50",
+        "specs": {
+          "length1": "180",
+          "length2": "350"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Duplicate source codes: 351-3 (sizes 3 & 4) and 351-5 (sizes 5, 6 & 7) — confirm authoritative SKUs.",
+      "Units for Size, Length 1, and Length 2 are not stated in the workbook headers."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "allen-key-long-metric",
+    "slug": "allen-key-long-metric",
+    "name": "Allen Key Long (Metric)",
+    "categoryId": "allen-keys-sets",
+    "summary": "22 long-arm metric hex keys (codes 351L-03 through 351L-24).",
+    "description": "Extended-reach metric L-shaped hex keys spanning 22 sizes from 3 to 24 with extended secondary arm lengths.",
+    "imageUrl": "/assets/products/allen-key.jpg",
+    "imageMatchNote": "Probable family photo (Allen Key.jpg.jpeg)",
+    "sourceWorkbook": "Allen key long Metric.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length1",
+        "label": "Length 1",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "length2",
+        "label": "Length 2",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "aklm-1",
+        "code": "351L-03",
+        "size": "3",
+        "specs": {
+          "length1": "27",
+          "length2": "110"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-2",
+        "code": "351L-04",
+        "size": "4",
+        "specs": {
+          "length1": "27",
+          "length2": "110"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-3",
+        "code": "351L-05",
+        "size": "5",
+        "specs": {
+          "length1": "29",
+          "length2": "118"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-4",
+        "code": "351L-06",
+        "size": "6",
+        "specs": {
+          "length1": "34",
+          "length2": "138"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-5",
+        "code": "351L-07",
+        "size": "7",
+        "specs": {
+          "length1": "38",
+          "length2": "148"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-6",
+        "code": "351L-08",
+        "size": "8",
+        "specs": {
+          "length1": "42",
+          "length2": "158"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-7",
+        "code": "351L-09",
+        "size": "9",
+        "specs": {
+          "length1": "45",
+          "length2": "178"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-8",
+        "code": "351L-10",
+        "size": "10",
+        "specs": {
+          "length1": "45",
+          "length2": "178"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-9",
+        "code": "351L-11",
+        "size": "11",
+        "specs": {
+          "length1": "45",
+          "length2": "180"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-10",
+        "code": "351L-12",
+        "size": "12",
+        "specs": {
+          "length1": "45",
+          "length2": "180"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-11",
+        "code": "351L-13",
+        "size": "13",
+        "specs": {
+          "length1": "55",
+          "length2": "210"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-12",
+        "code": "351L-14",
+        "size": "14",
+        "specs": {
+          "length1": "60",
+          "length2": "211"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-13",
+        "code": "351L-15",
+        "size": "15",
+        "specs": {
+          "length1": "65",
+          "length2": "210"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-14",
+        "code": "351L-16",
+        "size": "16",
+        "specs": {
+          "length1": "75",
+          "length2": "235"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-15",
+        "code": "351L-17",
+        "size": "17",
+        "specs": {
+          "length1": "75",
+          "length2": "240"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-16",
+        "code": "351L-18",
+        "size": "18",
+        "specs": {
+          "length1": "80",
+          "length2": "270"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-17",
+        "code": "351L-19",
+        "size": "19",
+        "specs": {
+          "length1": "83",
+          "length2": "300"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-18",
+        "code": "351L-20",
+        "size": "20",
+        "specs": {
+          "length1": "83",
+          "length2": "310"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-19",
+        "code": "351L-21",
+        "size": "21",
+        "specs": {
+          "length1": "85",
+          "length2": "330"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-20",
+        "code": "351L-22",
+        "size": "22",
+        "specs": {
+          "length1": "85",
+          "length2": "330"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-21",
+        "code": "351L-23",
+        "size": "23",
+        "specs": {
+          "length1": "88",
+          "length2": "330"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aklm-22",
+        "code": "351L-24",
+        "size": "24",
+        "specs": {
+          "length1": "88",
+          "length2": "335"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Size, Length 1, and Length 2 are not stated in the workbook headers."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "allen-key-imperial",
+    "slug": "allen-key-imperial",
+    "name": "Allen Key (Imperial)",
+    "categoryId": "allen-keys-sets",
+    "summary": "9 imperial hex key sizes from 3/8\" through 1-1/2\".",
+    "description": "Individual imperial-sized hex keys covering 9 heavy-duty sizes from 3/8\" up to 1-1/2\".",
+    "imageUrl": "/assets/products/allen-key.jpg",
+    "imageMatchNote": "Probable family photo (Allen Key.jpg.jpeg)",
+    "sourceWorkbook": "Allen Key.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length1",
+        "label": "Length 1",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "length2",
+        "label": "Length 2",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeUnit": "in",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "aki-1",
+        "code": "351-00",
+        "size": "3/8“",
+        "specs": {
+          "length1": "47",
+          "length2": "120"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-2",
+        "code": "351-208",
+        "size": "7/16“",
+        "specs": {
+          "length1": "-",
+          "length2": "130"
+        },
+        "flagNote": "Length 1 listed as '-' in source workbook — confirm dimension."
+      },
+      {
+        "id": "aki-3",
+        "code": "351-210",
+        "size": "1/2”",
+        "specs": {
+          "length1": "56",
+          "length2": "140"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-4",
+        "code": "351-214",
+        "size": "5/8”",
+        "specs": {
+          "length1": "65",
+          "length2": "151"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-5",
+        "code": "351-218",
+        "size": "3/4“",
+        "specs": {
+          "length1": "83",
+          "length2": "176"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-6",
+        "code": "351-222",
+        "size": "7/8”",
+        "specs": {
+          "length1": "90",
+          "length2": "205"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-7",
+        "code": "351-226",
+        "size": "1“",
+        "specs": {
+          "length1": "95",
+          "length2": "218"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-8",
+        "code": "351-234",
+        "size": "1-1/4”",
+        "specs": {
+          "length1": "120",
+          "length2": "227"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "aki-9",
+        "code": "351-242",
+        "size": "1-1/2“",
+        "specs": {
+          "length1": "140",
+          "length2": "250"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Length 1 and Length 2 are not stated in the workbook headers.",
+      "Row 351-208 (7/16\") lists '-' for Length 1; source inch quotation glyphs vary."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "allen-keys-hex-long-ball-head-9-pcs-set",
+    "slug": "allen-keys-hex-long-ball-head-9-pcs-set",
+    "name": "Allen Keys Hex Long Ball Head (9 Pcs Set)",
+    "categoryId": "allen-keys-sets",
+    "summary": "9-piece long ball-head hex key set (code 351LB-10K, sizes 1.5–10).",
+    "description": "Nine-piece long-arm ball-head hex key set in a folding holder covering sizes 1.5 through 10.",
+    "imageUrl": "/assets/products/allen-keys-hex-long-ball-head-9-pcs-set.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Allen Keys Hex Long Ball Head 9 Pcs set.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "akhlbh-1",
+        "code": "351LB-10K",
+        "size": "1.5 , 2 , 2.5 , 3 , 4 , 5 , 6 , 8 , 10",
+        "specs": {},
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Size unit (likely mm) is not explicitly stated in the workbook header."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "allen-keys-set-ball-head-imperial-9-pcs-set",
+    "slug": "allen-keys-set-ball-head-imperial-9-pcs-set",
+    "name": "Allen Keys Set Ball Head Imperial (9 Pcs Set)",
+    "categoryId": "allen-keys-sets",
+    "summary": "9-piece imperial ball-head hex set (code 351BOAF-10K, 1/16\" to 3/8\").",
+    "description": "Nine-piece imperial ball-head hex key set spanning 1/16\" to 3/8\" in an organized holder.",
+    "imageUrl": "/assets/products/allen-keys-set-ball-head-imperial-9-pcs-set.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Allen Keys Set Ball Head Imperial 9 Pcs Set.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [],
+    "sizeUnit": "in",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "akbhi-1",
+        "code": "351BOAF-10K",
+        "size": "1/16\", 5/64\", 3/32\", 1/8\", 5/32\",3/16\", 1/4\", 5/16\", 3/8\"",
+        "specs": {},
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "allen-keys-set-ball-head-metric-9-pcs-set",
+    "slug": "allen-keys-set-ball-head-metric-9-pcs-set",
+    "name": "Allen Keys Set Ball Head Metric (9 Pcs Set)",
+    "categoryId": "allen-keys-sets",
+    "summary": "9-piece metric ball-head hex set (code 351BO-10K, 1.5–10 mm).",
+    "description": "Nine-piece metric ball-head hex key set covering 1.5 mm through 10 mm.",
+    "imageUrl": "/assets/products/allen-keys-set-ball-head-metric-9-pcs-set.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Allen Keys Set Ball Head Metric 9 Pcs Set.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [],
+    "sizeUnit": "mm",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "akbhm-1",
+        "code": "351BO-10K",
+        "size": "1.5 , 2 , 2.5 , 3 , 4 , 5 , 6 , 8 , 10",
+        "specs": {},
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "allen-keys-torx-long-9-pcs-set",
+    "slug": "allen-keys-torx-long-9-pcs-set",
+    "name": "Allen Keys Torx Long (9 Pcs Set)",
+    "categoryId": "allen-keys-sets",
+    "summary": "9-piece long Torx key set (code 351LTX-10K, T10–T50).",
+    "description": "Nine-piece long-arm Torx key set covering T10 through T50 star fastener profiles.",
+    "imageUrl": "/assets/products/allen-keys-torx-long-9-pcs-set.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Allen Keys Torx Long 9 Pcs Set.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [],
+    "sizeUnit": "Torx",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "aktl-1",
+        "code": "351LTX-10K",
+        "size": "T10, T15 , T20, T25 , T27, T30 , T40, T45, T50",
+        "specs": {},
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "bolt-cutter",
+    "slug": "bolt-cutter",
+    "name": "Bolt Cutter",
+    "categoryId": "cutting-tools",
+    "summary": "9 bolt cutter lengths from 200 to 1220 with jaw geometry and capacity specs.",
+    "description": "Heavy-duty manual bolt cutters offered in 9 overall lengths (codes 357-08 through 357-48) with A/B/C dimensions and cutting capacity values from the specification sheet.",
+    "imageUrl": "/assets/products/bolt-cutter.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Bolt Cutter.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "a",
+        "label": "Dim A",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "b",
+        "label": "Dim B",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "c",
+        "label": "Dim C",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "cap",
+        "label": "Cap",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeLabel": "Length",
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "bc-1",
+        "code": "357-08",
+        "size": "200",
+        "specs": {
+          "a": "35",
+          "b": "16",
+          "c": "4",
+          "cap": "—"
+        },
+        "flagNote": "Capacity ('Cap') cell is blank in source workbook — confirm value."
+      },
+      {
+        "id": "bc-2",
+        "code": "357-12",
+        "size": "300",
+        "specs": {
+          "a": "50",
+          "b": "20",
+          "c": "6",
+          "cap": "4 - 5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-3",
+        "code": "357-14",
+        "size": "350",
+        "specs": {
+          "a": "60",
+          "b": "26",
+          "c": "7",
+          "cap": "5 - 7"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-4",
+        "code": "357-18",
+        "size": "450",
+        "specs": {
+          "a": "70",
+          "b": "29",
+          "c": "8",
+          "cap": "6 - 8"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-5",
+        "code": "357-24",
+        "size": "610",
+        "specs": {
+          "a": "85",
+          "b": "33",
+          "c": "9.5",
+          "cap": "8 - 10"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-6",
+        "code": "357-30",
+        "size": "760",
+        "specs": {
+          "a": "95",
+          "b": "36",
+          "c": "11",
+          "cap": "10 - 13"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-7",
+        "code": "357-36",
+        "size": "915",
+        "specs": {
+          "a": "110",
+          "b": "39",
+          "c": "13",
+          "cap": "12 - 16"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-8",
+        "code": "357-42",
+        "size": "1070",
+        "specs": {
+          "a": "120",
+          "b": "43",
+          "c": "14",
+          "cap": "14 - 19"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bc-9",
+        "code": "357-48",
+        "size": "1220",
+        "specs": {
+          "a": "155",
+          "b": "60",
+          "c": "17",
+          "cap": "16 - 22"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Length, A, B, C, and Cap are not explicitly stated in the workbook.",
+      "Row 357-08 (Length 200) has a blank Cap cell in the source workbook."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "cable-cutter-long",
+    "slug": "cable-cutter-long",
+    "name": "Cable Cutter Long",
+    "categoryId": "cutting-tools",
+    "summary": "4 long-handle cable cutters with 120–400 mm² cutting capacity.",
+    "description": "Long-handled manual cable cutters spanning four lengths (350 to 800) with rated cross-sectional cutting capacities from 120 to 400 mm².",
+    "imageUrl": "/assets/products/cable-cutter-long.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Cable Cutter Long.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "cutArea",
+        "label": "Cut Area",
+        "unit": "mm²",
+        "unitUncertain": false
+      }
+    ],
+    "sizeLabel": "Length",
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "ccl-1",
+        "code": "356-14",
+        "size": "350",
+        "specs": {
+          "cutArea": "120"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "ccl-2",
+        "code": "356-18",
+        "size": "450",
+        "specs": {
+          "cutArea": "150"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "ccl-3",
+        "code": "356-24",
+        "size": "600",
+        "specs": {
+          "cutArea": "240"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "ccl-4",
+        "code": "356-32",
+        "size": "800",
+        "specs": {
+          "cutArea": "400"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Length unit is not explicitly stated in the workbook header (Cut area is supplied in mm²)."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "cable-cutter",
+    "slug": "cable-cutter",
+    "name": "Cable Cutter",
+    "categoryId": "cutting-tools",
+    "summary": "3 hand cable cutters (150–250) with copper & aluminium cable ratings.",
+    "description": "Compact hand cable cutters in three sizes (codes 350-06 through 350-10) listing copper cable capacity, aluminium cable capacity, and weight in kg.",
+    "imageUrl": "/assets/products/cable-cutter.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Cable Cutter.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "cuCable",
+        "label": "Cu Cable",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "aluCable",
+        "label": "Alu Cable",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "weightKg",
+        "label": "Weight",
+        "unit": "kg",
+        "unitUncertain": false
+      }
+    ],
+    "sizeLabel": "Length",
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "cc-1",
+        "code": "350-06",
+        "size": "150",
+        "specs": {
+          "cuCable": "22",
+          "aluCable": "25",
+          "weightKg": "0.175"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "cc-2",
+        "code": "350-08",
+        "size": "200",
+        "specs": {
+          "cuCable": "38",
+          "aluCable": "38",
+          "weightKg": "0.245"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "cc-3",
+        "code": "350-10",
+        "size": "250",
+        "specs": {
+          "cuCable": "60",
+          "aluCable": "70",
+          "weightKg": "0.325"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Length, Cu Cable, and Alu Cable capacity are not explicitly stated in the workbook."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "bar-bending-key",
+    "slug": "bar-bending-key",
+    "name": "Bar Bending Key",
+    "categoryId": "bending-tools",
+    "summary": "12 rebar bending keys (sizes 8 to 40, weights 0.5–5.5 kg).",
+    "description": "Manual steel bar bending keys across 12 sizes (codes 455-08 through 455-40) with listed handle lengths and weights in kg.",
+    "imageUrl": "/assets/products/bar-bending-key.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Bar Bending Key.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "weightKg",
+        "label": "Weight",
+        "unit": "kg",
+        "unitUncertain": false
+      }
+    ],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "bbk-1",
+        "code": "455-08",
+        "size": "8",
+        "specs": {
+          "length": "18”",
+          "weightKg": "0.5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-2",
+        "code": "455-10",
+        "size": "10",
+        "specs": {
+          "length": "18”",
+          "weightKg": "0.7"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-3",
+        "code": "455-12",
+        "size": "12",
+        "specs": {
+          "length": "20’",
+          "weightKg": "0.9"
+        },
+        "flagNote": "Length mark uses single prime (20’) instead of inch mark — confirm unit/value."
+      },
+      {
+        "id": "bbk-4",
+        "code": "455-14",
+        "size": "14",
+        "specs": {
+          "length": "21”",
+          "weightKg": "1.2"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-5",
+        "code": "455-16",
+        "size": "16",
+        "specs": {
+          "length": "22”",
+          "weightKg": "1.5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-6",
+        "code": "455-18",
+        "size": "18",
+        "specs": {
+          "length": "23”",
+          "weightKg": "1.7"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-7",
+        "code": "455-20",
+        "size": "20",
+        "specs": {
+          "length": "24”",
+          "weightKg": "2"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-8",
+        "code": "455-22",
+        "size": "22",
+        "specs": {
+          "length": "25”",
+          "weightKg": "2.5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-9",
+        "code": "455-24",
+        "size": "24",
+        "specs": {
+          "length": "25”",
+          "weightKg": "2.65"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-10",
+        "code": "455-26",
+        "size": "26",
+        "specs": {
+          "length": "26”",
+          "weightKg": "3.5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-11",
+        "code": "455-32",
+        "size": "32",
+        "specs": {
+          "length": "26”",
+          "weightKg": "4.9"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbk-12",
+        "code": "455-40",
+        "size": "40",
+        "specs": {
+          "length": "26”",
+          "weightKg": "5.5"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Length values contain inconsistent quote/prime marks (e.g. 20’ on 455-12 vs 18” on others) — confirm units.",
+      "Size unit is not explicitly stated in the workbook header."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "bar-bending-plate",
+    "slug": "bar-bending-plate",
+    "name": "Bar Bending Plate",
+    "categoryId": "bending-tools",
+    "summary": "5 bar bending plate variants across 3 size groups (1.3–8.5 kg).",
+    "description": "Heavy steel bar bending plates compiled from three size groupings in the source workbook, with product codes, sizes, and weights in kg.",
+    "imageUrl": "/assets/products/bar-bending-plate.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Bar Bending Plate.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "group",
+        "label": "Sheet Group",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "weightKg",
+        "label": "Weight",
+        "unit": "kg",
+        "unitUncertain": false
+      }
+    ],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "bbp-1",
+        "code": "456-15",
+        "size": "15x15",
+        "specs": {
+          "group": "Table 1",
+          "weightKg": "1.3"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbp-2",
+        "code": "456-16",
+        "size": "18x18",
+        "specs": {
+          "group": "Table 1",
+          "weightKg": "1.8"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbp-3",
+        "code": "456-25",
+        "size": "20x25",
+        "specs": {
+          "group": "Table 1",
+          "weightKg": "2.6"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbp-4",
+        "code": "456-2179",
+        "size": "8",
+        "specs": {
+          "group": "Table 2",
+          "weightKg": "5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bbp-5",
+        "code": "456-2178",
+        "size": "22",
+        "specs": {
+          "group": "Table 3",
+          "weightKg": "8.5"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Source workbook splits entries across 3 repeated-header mini-tables; Size units are not explicitly stated."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "bending-spring",
+    "slug": "bending-spring",
+    "name": "Bending Spring",
+    "categoryId": "bending-tools",
+    "summary": "2 conduit bending springs (20 mm & 25 mm diameter, 70 mm length).",
+    "description": "Internal conduit bending springs in 20 mm and 25 mm diameters (codes 497-20 and 497-25) with 70 mm length and unit weights.",
+    "imageUrl": "/assets/products/bending-spring.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Bending Spring.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "mm",
+        "unitUncertain": false
+      },
+      {
+        "key": "weightKg",
+        "label": "Weight",
+        "unit": "kg",
+        "unitUncertain": false
+      }
+    ],
+    "sizeLabel": "Diameter",
+    "sizeUnit": "mm",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "bs-1",
+        "code": "497-20",
+        "size": "20 mm",
+        "specs": {
+          "length": "70 mm",
+          "weightKg": "0.35"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bs-2",
+        "code": "497-25",
+        "size": "25 mm",
+        "specs": {
+          "length": "70 mm",
+          "weightKg": "0.45"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "adjustable-spanner",
+    "slug": "adjustable-spanner",
+    "name": "Adjustable Spanner",
+    "categoryId": "punches-hand-tools",
+    "summary": "9 nominal sizes from 4\" to 30\" (sizes supplied; SKU codes pending).",
+    "description": "Adjustable wrench/spanner line covering 9 nominal inch sizes from 4\" through 30\" based on the supplied size schedule.",
+    "imageUrl": "/assets/products/adjustable-spanner.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Adjustable Spanner.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [],
+    "sizeUnit": "in",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "as-1",
+        "code": "",
+        "size": "4\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-2",
+        "code": "",
+        "size": "6\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-3",
+        "code": "",
+        "size": "8\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-4",
+        "code": "",
+        "size": "10\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-5",
+        "code": "",
+        "size": "12\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-6",
+        "code": "",
+        "size": "15\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-7",
+        "code": "",
+        "size": "18\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-8",
+        "code": "",
+        "size": "24\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      },
+      {
+        "id": "as-9",
+        "code": "",
+        "size": "30\"",
+        "specs": {},
+        "flagNote": "No product code supplied in source workbook — inquire by size."
+      }
+    ],
+    "dataFlags": [
+      "Source workbook lists Size values only (4\"–30\"), with no product codes or additional attributes."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "center-punch",
+    "slug": "center-punch",
+    "name": "Center Punch",
+    "categoryId": "punches-hand-tools",
+    "summary": "5 individual center punches (codes 404-04 through 404-10).",
+    "description": "Individual knurled steel center punches in five tip sizes (4 through 10) with lengths from 120 to 250.",
+    "imageUrl": "/assets/products/center-punch.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Center Punch.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "dia",
+        "label": "Dia",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeLabel": "Tip",
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "cp-1",
+        "code": "404-04",
+        "size": "4",
+        "specs": {
+          "length": "120",
+          "dia": "10"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "cp-2",
+        "code": "404-05",
+        "size": "5",
+        "specs": {
+          "length": "120",
+          "dia": "10"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "cp-3",
+        "code": "404-06",
+        "size": "6",
+        "specs": {
+          "length": "150",
+          "dia": "10"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "cp-4",
+        "code": "404-08",
+        "size": "8",
+        "specs": {
+          "length": "200",
+          "dia": "10"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "cp-5",
+        "code": "404-10",
+        "size": "10",
+        "specs": {
+          "length": "250",
+          "dia": "10"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Length, Tip, and Dia are not explicitly stated in workbook headers."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "center-punch-set-5-pcs",
+    "slug": "center-punch-set-5-pcs",
+    "name": "Center Punch Set (5 Pcs)",
+    "categoryId": "punches-hand-tools",
+    "summary": "5-piece center punch set (code 404K-H5, 4mm–8mm range).",
+    "description": "Five-piece center punch set covering 4mm to 8mm sizes with 150 length and 10 rod thickness.",
+    "imageUrl": "/assets/products/center-punch-set-5-pcs.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Center Punch Set 5 Pcs.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "rodTh",
+        "label": "Rod-Th",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeUnit": "mm",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "cp5-1",
+        "code": "404K-H5",
+        "size": "4mm - 8mm",
+        "specs": {
+          "length": "150",
+          "rodTh": "10"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Length and Rod-Th are not explicitly stated in workbook headers."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "center-punch-set-6-pcs",
+    "slug": "center-punch-set-6-pcs",
+    "name": "Center Punch Set (6 Pcs)",
+    "categoryId": "punches-hand-tools",
+    "summary": "6-piece center punch set (code 405-K06, sizes 1.5–8).",
+    "description": "Six-piece center punch set in a protective case with sizes 1.5, 2.5, 3, 5, 6, and 8 and length 150.",
+    "imageUrl": "/assets/products/center-punch-set-6-pcs.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Center Punch Set 6 Pcs.xlsx",
+    "status": "visible",
+    "featured": false,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "",
+        "unitUncertain": true
+      }
+    ],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "cp6-1",
+        "code": "405-K06",
+        "size": "1.5 , 2.5 , 3 , 5, 6 , 8",
+        "specs": {
+          "length": "150"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Units for Size and Length are not explicitly stated in workbook headers."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "american-styles-g-clamp",
+    "slug": "american-styles-g-clamp",
+    "name": "American Styles G-Clamp",
+    "categoryId": "clamps-vices-workshop",
+    "summary": "8 G-clamp sizes (codes 414-01 through 414-12, 0.066–1.5 kg).",
+    "description": "American-style screw G-clamps across 8 sizes compiled from the two side-by-side specification tables in the supplied workbook.",
+    "imageUrl": "/assets/products/american-styles-g-clamp.jpg",
+    "imageMatchNote": "Direct match (deduplicated against identical C CLAMPS image)",
+    "sourceWorkbook": "American Styles G-Clamp.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "lengthB",
+        "label": "Length (B)",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "weightKg",
+        "label": "Weight",
+        "unit": "kg",
+        "unitUncertain": false
+      }
+    ],
+    "sizeLabel": "Length (A)",
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "gc-1",
+        "code": "414-01",
+        "size": "25",
+        "specs": {
+          "lengthB": "20",
+          "weightKg": "0.066"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-2",
+        "code": "414-02",
+        "size": "50",
+        "specs": {
+          "lengthB": "30",
+          "weightKg": "0.24"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-3",
+        "code": "414-03",
+        "size": "75",
+        "specs": {
+          "lengthB": "52",
+          "weightKg": "0.29"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-4",
+        "code": "414-04",
+        "size": "100",
+        "specs": {
+          "lengthB": "60",
+          "weightKg": "0.475"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-5",
+        "code": "414-06",
+        "size": "150",
+        "specs": {
+          "lengthB": "75",
+          "weightKg": "0.855"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-6",
+        "code": "414-08",
+        "size": "200",
+        "specs": {
+          "lengthB": "83",
+          "weightKg": "1.025"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-7",
+        "code": "414-10",
+        "size": "250",
+        "specs": {
+          "lengthB": "80",
+          "weightKg": "1.25"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "gc-8",
+        "code": "414-12",
+        "size": "300",
+        "specs": {
+          "lengthB": "100",
+          "weightKg": "1.5"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Left-hand table header contains typo 'ode' (expected 'Code') in source workbook.",
+      "Units for Length (A) and Length (B) are not stated in workbook headers."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "bench-vices",
+    "slug": "bench-vices",
+    "name": "Bench Vices",
+    "categoryId": "clamps-vices-workshop",
+    "summary": "6 workshop bench vices (sizes 75 to 300, weights 5–50 kg).",
+    "description": "Heavy-duty workshop bench vices in six sizes (codes 416-03 through 416-12) with overall dimensions, jaw measurements (O-J, W-J, D-J), and weights in kg.",
+    "imageUrl": "/assets/products/bench-vices.jpg",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Bench Vices.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "table",
+    "columns": [
+      {
+        "key": "length",
+        "label": "Length",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "width",
+        "label": "Width",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "oj",
+        "label": "O-J",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "wj",
+        "label": "W-J",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "dj",
+        "label": "D-J",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "weightKg",
+        "label": "Weight",
+        "unit": "kg",
+        "unitUncertain": false
+      }
+    ],
+    "sizeUnit": "",
+    "sizeUnitUncertain": true,
+    "variants": [
+      {
+        "id": "bv-1",
+        "code": "416-03",
+        "size": "75",
+        "specs": {
+          "length": "240",
+          "width": "100",
+          "oj": "75",
+          "wj": "75",
+          "dj": "50",
+          "weightKg": "5"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bv-2",
+        "code": "416-04",
+        "size": "100",
+        "specs": {
+          "length": "315",
+          "width": "130",
+          "oj": "120",
+          "wj": "100",
+          "dj": "55",
+          "weightKg": "9"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bv-3",
+        "code": "416-06",
+        "size": "150",
+        "specs": {
+          "length": "425",
+          "width": "170",
+          "oj": "160",
+          "wj": "150",
+          "dj": "80",
+          "weightKg": "20"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bv-4",
+        "code": "416-08",
+        "size": "200",
+        "specs": {
+          "length": "490",
+          "width": "190",
+          "oj": "220",
+          "wj": "200",
+          "dj": "100",
+          "weightKg": "30"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bv-5",
+        "code": "416-10",
+        "size": "250",
+        "specs": {
+          "length": "615",
+          "width": "250",
+          "oj": "275",
+          "wj": "250",
+          "dj": "110",
+          "weightKg": "41"
+        },
+        "flagNote": ""
+      },
+      {
+        "id": "bv-6",
+        "code": "416-12",
+        "size": "300",
+        "specs": {
+          "length": "670",
+          "width": "300",
+          "oj": "300",
+          "wj": "300",
+          "dj": "100",
+          "weightKg": "50"
+        },
+        "flagNote": ""
+      }
+    ],
+    "dataFlags": [
+      "Dimension units and jaw abbreviations (O-J, W-J, D-J) are not explicitly defined in the workbook."
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "barrel-rotary-pump",
+    "slug": "barrel-rotary-pump",
+    "name": "Barrel Rotary Pump",
+    "categoryId": "clamps-vices-workshop",
+    "summary": "Hand-operated polypropylene rotary drum pump (code 375BL-0, 5–55 gal drums).",
+    "description": "Rotary hand-operated polypropylene barrel pump suited for 5, 15, 30, and 55 gallon drums with 2\" MNPT bung adapter and 1060 mm suction tube.",
+    "imageUrl": "/assets/products/barrel-rotary-pump.png",
+    "imageMatchNote": "Direct match",
+    "sourceWorkbook": "Barrel Rotary Pump.xlsx",
+    "status": "visible",
+    "featured": true,
+    "packagingNote": "",
+    "displayMode": "datasheet",
+    "columns": [
+      {
+        "key": "theory",
+        "label": "Theory",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "usage",
+        "label": "Usage",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "gallon_drum",
+        "label": "Gallon Drum",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "mounting",
+        "label": "Mounting",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "suction_tube_l",
+        "label": "Suction Tube L",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "inlet_size",
+        "label": "Inlet Size",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "outlet_size",
+        "label": "Outlet Size",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "wetted_parts",
+        "label": "Wetted Parts",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "material",
+        "label": "Material",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "diameter",
+        "label": "Diameter",
+        "unit": "",
+        "unitUncertain": false
+      },
+      {
+        "key": "flow",
+        "label": "Flow",
+        "unit": "",
+        "unitUncertain": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "unit": "",
+        "unitUncertain": false
+      }
+    ],
+    "sizeLabel": "Drum Compatibility",
+    "sizeUnit": "gal",
+    "sizeUnitUncertain": false,
+    "variants": [
+      {
+        "id": "brp-1",
+        "code": "375BL-0",
+        "size": "5, 15, 30, 55",
+        "specs": {
+          "theory": "Rotary Hand Operated , Polypropylene Pump , Acid, Alkali, Gasoline,",
+          "usage": "Diesel, Oil, Water, Alcohol, Chemicals",
+          "gallon_drum": "5, 15, 30, 55",
+          "mounting": "2\" Mnpt Bung Adapter",
+          "capacity": "280 Ml Per Rotation",
+          "suction_tube_l": "1060 mm",
+          "inlet_size": "1-1/4\" O.D.",
+          "outlet_size": "1\" O.D. Curved Spout , Viton Seal,",
+          "wetted_parts": "Ryton Vane, PP Spout , PP Suction Tube",
+          "material": "Iron",
+          "diameter": "130 mm",
+          "flow": "25L / minits",
+          "weight": "4.0kg."
+        },
+        "flagNote": "Source Flow value reads '25L / minits' — preserved verbatim for confirmation."
+      }
+    ],
+    "dataFlags": [
+      "Source workbook uses key-value layout with product code in header cell.",
+      "Flow field reads '25L / minits' — preserved verbatim; confirm exact unit/spelling."
+    ],
+    "updatedAt": "2026-12-03"
+  }
+]

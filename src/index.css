@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-canvas: #F7F7F5;
+  --color-surface: #FFFFFF;
+  --color-subtle: #EFEFF2;
+  --color-ink: #161826;
+  --color-ink-secondary: #4B5066;
+  --color-ink-muted: #666B82;
+  --color-border: #DCDFE6;
+  --color-border-strong: #C3C8D4;
+
+  --color-sun-red: #CD3B33;
+  --color-sun-red-hover: #B02E27;
+  --color-sun-red-text: #B52F28;
+  --color-sun-red-tint: #FDF2F1;
+
+  --color-sun-indigo: #3A3892;
+  --color-sun-indigo-dark: #22215B;
+  --color-sun-indigo-tint: #F1F2FA;
+
+  --color-warn-bg: #FEF7E6;
+  --color-warn-border: #E5C16C;
+  --color-warn-text: #7A520B;
+
+  --color-ok-bg: #EDF8F2;
+  --color-ok-border: #A8DBBE;
+  --color-ok-text: #19633F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-sun-indigo);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
